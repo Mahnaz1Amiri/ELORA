@@ -1,145 +1,317 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>الورا | دنیای عطر و رایحه</title>
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ELORA - دنیای عطرهای خاص و لوکس">
+    <title>ELORA | دنیای رایحه‌های خاص</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-<header>
-<div class="container nav">
+<div class="announcement">
+    ✦ دنیایی از رایحه‌های خاص | تجربه‌ای متفاوت با ELORA ✦
+</div>
 
-<a class="brand" href="index.html">
-<span class="brand-mark">✦</span>
-<span>الورا<small>دنیای عطر و رایحه</small></span>
+<header class="header">
+    <div class="container navbar">
+
+        <button class="menu-toggle" aria-label="باز کردن منو">☰</button>
+
+        <nav class="navigation">
+            <a class="active" href="index.html">خانه</a>
+            <a href="#collection">مجموعه عطرها</a>
+            <a href="about.html">داستان الورا</a>
+            <a href="magazine.html">مجله عطر</a>
+            <a href="contact.html">تماس با ما</a>
+        </nav>
+
+        <a href="index.html" class="logo">
+    <span>ELORA</span>
+    <small>THE ART OF PERFUME</small>
 </a>
 
-<nav class="links">
-<a class="active" href="index.html">خانه</a>
-<a href="about.html">درباره ما</a>
-<a href="contact.html">ارتباط با ما</a>
-<a href="magazine.html">مجله عطر</a>
-</nav>
+        <a href="#collection" class="shop-button">کشف مجموعه ↙</a>
 
-<a class="nav-cta" href="#products">کشف رایحه‌ها ←</a>
-
-</div>
+    </div>
 </header>
 
 <main>
 
-<section class="container hero">
+<!-- HERO -->
 
-<div class="hero-copy">
-<span class="eyebrow">رایحه‌ای فراتر از یک انتخاب</span>
+<section class="hero">
+    <div class="hero-background"></div>
+    <div class="hero-overlay"></div>
 
-<h1>امضای تو،<br>رایحه توست.</h1>
+    <div class="container hero-content">
 
-<p>
-به دنیای الورا خوش آمدید؛ جایی که عطرها فقط یک رایحه نیستند،
-بلکه بخشی از خاطره‌ها، احساسات و شخصیت شما می‌شوند.
-</p>
+        <div class="hero-text">
+            <span class="hero-label">DISCOVER YOUR SIGNATURE SCENT</span>
 
-<div class="hero-actions">
-<a class="btn" href="#products">کشف عطرها ←</a>
-<a class="btn-outline" href="about.html">داستان الورا</a>
-</div>
-</div>
+            <h1>
+                هر رایحه،
+                <br>
+                <span>یک امضای ماندگار</span>
+            </h1>
 
-<div class="hero-visual">
-<img src="images/hero.jpg" alt="عطر لوکس الورا">
-</div>
+            <p>
+                بعضی حضورها فراموش نمی‌شوند؛
+                درست مثل رایحه‌ای که برای همیشه در خاطره‌ها می‌ماند.
+                دنیای متفاوت عطرها را با الورا تجربه کنید.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#collection" class="gold-button">مشاهده عطرها ↙</a>
+                <a href="about.html" class="text-button">داستان الورا</a>
+            </div>
+        </div>
+
+        <div class="hero-caption">
+            <span>01 — ELORA COLLECTION</span>
+            <span>THE BEAUTY OF SCENT</span>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- INTRO -->
+
+<section class="intro container">
+
+    <div class="intro-image">
+        <img src="images/perfume1.jpg" alt="عطر لوکس الورا">
+        <div class="image-decoration">E</div>
+    </div>
+
+    <div class="intro-content">
+        <span class="section-label">WELCOME TO ELORA</span>
+
+        <h2>
+            رایحه‌ای برای
+            <br>
+            <span>متفاوت بودن</span>
+        </h2>
+
+        <p>
+            عطر فقط یک رایحه نیست؛ زبان بی‌کلام شخصیت شماست.
+            در الورا مجموعه‌ای از رایحه‌های خاص را گرد هم آورده‌ایم
+            تا هر فرد بتواند امضای بویایی خودش را پیدا کند.
+        </p>
+
+        <a href="about.html" class="dark-button">بیشتر درباره ما ←</a>
+    </div>
 
 </section>
 
-<section class="container features">
 
-<div class="feature">
-<b>✧ اصالت و کیفیت</b>
-<span>انتخاب رایحه‌های ماندگار</span>
-</div>
+<!-- PRODUCTS -->
 
-<div class="feature">
-<b>♧ بسته‌بندی خاص</b>
-<span>توجه به جزئیات هر سفارش</span>
-</div>
+<section class="collection" id="collection">
 
-<div class="feature">
-<b>➤ ارسال سریع</b>
-<span>همراه شما در سراسر کشور</span>
-</div>
+    <div class="container">
 
-<div class="feature">
-<b>♡ پشتیبانی</b>
-<span>همراهی در انتخاب رایحه</span>
-</div>
+        <div class="section-heading">
+            <div>
+                <span class="section-label">THE EXCLUSIVE COLLECTION</span>
+                <h2>دنیای رایحه‌های الورا</h2>
+                <p>انتخابی از میان رایحه‌های متفاوت و خاص</p>
+            </div>
+
+            <span class="collection-number">COLLECTION / 2026</span>
+        </div>
+
+        <div class="product-grid">
+
+            <article class="product-card">
+                <div class="product-photo">
+                    <img src="images/perfume1.jpg" alt="عطر عنبر طلایی">
+                    <span class="product-badge">BEST SELLER</span>
+                    <a href="contact.html" class="product-link">اطلاعات بیشتر +</a>
+                </div>
+
+                <div class="product-info">
+                    <span>ORIENTAL · WARM</span>
+                    <h3>عنبر طلایی</h3>
+                    <p>گرم، عمیق و ماندگار</p>
+                    <strong>۳,۸۵۰,۰۰۰ تومان</strong>
+                </div>
+            </article>
+
+
+            <article class="product-card">
+                <div class="product-photo">
+                    <img src="images/perfume2.jpg" alt="عطر رز مخملی">
+                    <span class="product-badge">NEW ARRIVAL</span>
+                    <a href="contact.html" class="product-link">اطلاعات بیشتر +</a>
+                </div>
+
+                <div class="product-info">
+                    <span>FLORAL · SOFT</span>
+                    <h3>رز مخملی</h3>
+                    <p>لطیف، گلی و ظریف</p>
+                    <strong>۴,۲۰۰,۰۰۰ تومان</strong>
+                </div>
+            </article>
+
+
+            <article class="product-card">
+                <div class="product-photo">
+                    <img src="images/perfume3.jpg" alt="عطر چوب و دود">
+                    <span class="product-badge">SIGNATURE</span>
+                    <a href="contact.html" class="product-link">اطلاعات بیشتر +</a>
+                </div>
+
+                <div class="product-info">
+                    <span>WOODY · DARK</span>
+                    <h3>چوب و دود</h3>
+                    <p>تلخ، چوبی و متمایز</p>
+                    <strong>۵,۱۰۰,۰۰۰ تومان</strong>
+                </div>
+            </article>
+
+
+            <article class="product-card">
+                <div class="product-photo">
+                    <img src="images/perfume1.jpg" alt="عطر سپیده‌دم">
+                    <span class="product-badge">POPULAR</span>
+                    <a href="contact.html" class="product-link">اطلاعات بیشتر +</a>
+                </div>
+
+                <div class="product-info">
+                    <span>FRESH · AQUATIC</span>
+                    <h3>سپیده‌دم</h3>
+                    <p>خنک، شفاف و پرطراوت</p>
+                    <strong>۳,۴۵۰,۰۰۰ تومان</strong>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- BANNER -->
+
+<section class="visual-banner">
+
+    <div class="visual-image"></div>
+
+    <div class="visual-content">
+        <span>THE POWER OF FRAGRANCE</span>
+        <h2>حضور تو،<br>با یک رایحه آغاز می‌شود.</h2>
+        <a href="magazine.html" class="gold-button">دنیای عطر را کشف کن ↙</a>
+    </div>
 
 </section>
 
-<section class="container" id="products">
 
-<div class="section-head">
-<div>
-<h2>محبوب‌ترین رایحه‌ها</h2>
-<p>انتخاب‌هایی برای سلیقه‌های ماندگار</p>
-</div>
-<span class="eyebrow">ELORA COLLECTION</span>
-</div>
+<!-- CATEGORIES -->
 
-<div class="products">
+<section class="categories container">
 
-<article class="product">
-<img src="images/amber.jpg" alt="عنبر طلایی">
-<div class="product-info">
-<h3>عنبر طلایی</h3>
-<p>گرم، عمیق و ماندگار</p>
-<strong>۳,۸۵۰,۰۰۰ تومان</strong>
-</div>
-</article>
+    <div class="section-heading">
+        <div>
+            <span class="section-label">FIND YOUR SCENT</span>
+            <h2>کشف دنیای رایحه‌ها</h2>
+        </div>
+    </div>
 
-<article class="product">
-<img src="images/rose.jpg" alt="رز مخملی">
-<div class="product-info">
-<h3>رز مخملی</h3>
-<p>لطیف، گلی و رمانتیک</p>
-<strong>۴,۲۰۰,۰۰۰ تومان</strong>
-</div>
-</article>
+    <div class="category-grid">
 
-<article class="product">
-<img src="images/wood.jpg" alt="چوب و دود">
-<div class="product-info">
-<h3>چوب و دود</h3>
-<p>چوبی، تلخ و متمایز</p>
-<strong>۵,۱۰۰,۰۰۰ تومان</strong>
-</div>
-</article>
+        <a href="magazine.html" class="category-card">
+            <img src="images/perfume1.jpg" alt="رایحه‌های گرم">
+            <div>
+                <span>01</span>
+                <h3>رایحه‌های گرم</h3>
+            </div>
+        </a>
 
-<article class="product">
-<img src="images/dawn.jpg" alt="سپیده‌دم">
-<div class="product-info">
-<h3>سپیده‌دم</h3>
-<p>خنک، شفاف و پرطراوت</p>
-<strong>۳,۴۵۰,۰۰۰ تومان</strong>
-</div>
-</article>
+        <a href="magazine.html" class="category-card">
+            <img src="images/perfume2.jpg" alt="رایحه‌های شیرین">
+            <div>
+                <span>02</span>
+                <h3>رایحه‌های شیرین</h3>
+            </div>
+        </a>
 
-</div>
+        <a href="magazine.html" class="category-card">
+            <img src="images/perfume3.jpg" alt="رایحه‌های چوبی">
+            <div>
+                <span>03</span>
+                <h3>رایحه‌های چوبی</h3>
+            </div>
+        </a>
+
+    </div>
 </section>
 
-<section class="container banner">
-<h2>رایحه‌ای که فراموش نمی‌شود</h2>
-<p>عطر مناسب خودت را پیدا کن.</p>
-<a class="btn" href="contact.html">ارتباط با ما</a>
+
+<!-- BRAND SECTION -->
+
+<section class="brand-section">
+    <div class="container brand-content">
+
+        <span class="section-label">MORE THAN A PERFUME</span>
+
+        <h2>زیبایی در جزئیات نهفته است.</h2>
+
+        <p>
+            الورا جایی برای کشف رایحه‌هایی است که با سلیقه،
+            شخصیت و لحظه‌های خاص زندگی شما همراه می‌شوند.
+        </p>
+
+        <a href="about.html" class="gold-button">درباره الورا</a>
+
+    </div>
 </section>
 
 </main>
 
-<footer>
-<p>© تمامی حقوق این وب‌سایت برای الورا محفوظ است.</p>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div class="footer-brand">
+            <h2>ELORA</h2>
+            <span>THE ART OF PERFUME</span>
+            <p>هنر انتخاب رایحه‌ای ماندگار</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>دسترسی سریع</h3>
+            <a href="index.html">خانه</a>
+            <a href="about.html">درباره ما</a>
+            <a href="magazine.html">مجله عطر</a>
+            <a href="contact.html">تماس با ما</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>ارتباط با الورا</h3>
+            <p>برای آشنایی بیشتر با دنیای الورا با ما همراه باشید.</p>
+            <a href="contact.html">ارتباط با ما ←</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 ELORA. All Rights Reserved.</p>
+        <span>MADE WITH ELEGANCE</span>
+    </div>
+
 </footer>
+
+<script src="js/script.js"></script>
 
 </body>
 </html>
