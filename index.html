@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -5,109 +6,490 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ELORA | دنیای عطرهای خاص</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <style>
-        *{margin:0;padding:0;box-sizing:border-box}
-        body{font-family:'Vazirmatn',sans-serif;background:#f8f5ef;color:#25221e}
-        a{text-decoration:none;color:inherit}
-        :root{--gold:#bd9860;--dark:#171613;--cream:#f8f5ef}
-        .top-bar{background:#171613;color:#d9c6a7;text-align:center;padding:10px;font-size:12px}
-        header{background:var(--cream);position:sticky;top:0;z-index:1000;border-bottom:1px solid #e9e0d3}
-        .header-inner{max-width:1250px;margin:auto;padding:20px 35px;display:flex;align-items:center;justify-content:space-between}
-        .brand{font-family:Georgia,serif;font-size:37px;font-weight:bold;letter-spacing:5px}
-        .brand span{color:var(--gold)}
-        nav{display:flex;gap:35px}
-        nav a{font-size:14px;transition:.3s}
-        nav a:hover{color:var(--gold)}
-        .header-button{border:1px solid var(--gold);padding:11px 22px;color:#8d6b3f;font-size:13px}
-        .menu-toggle{display:none;background:none;border:0;font-size:26px}
-        .hero{min-height:610px;background:linear-gradient(90deg,rgba(12,11,9,.8),rgba(12,11,9,.15)),url('images/banner.jpg') center/cover;display:flex;align-items:center;color:white}
-        .hero-content{max-width:1250px;width:100%;margin:auto;padding:70px 45px}
-        .hero small{color:#dfbd8c;letter-spacing:4px}
-        .hero h1{font-size:clamp(38px,5vw,65px);line-height:1.7;margin:20px 0}
-        .hero h1 span{color:#dfbd8c}
-        .hero p{color:#e4ded5;font-size:15px;line-height:2.5;max-width:530px;margin-bottom:30px}
-        .gold-button{display:inline-block;background:var(--gold);color:white;padding:14px 32px;transition:.3s}
-        .gold-button:hover{background:transparent;border:1px solid var(--gold)}
-        .section{max-width:1250px;margin:auto;padding:90px 35px}
-        .intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-        .intro img{width:100%;height:420px;object-fit:cover}
-        .intro small,.section-heading small{color:var(--gold);letter-spacing:3px}
-        .intro h2{font-size:30px;line-height:1.8;margin:18px 0}
-        .intro p{color:#77716a;line-height:2.6;font-size:14px;margin-bottom:25px}
-        .text-link{color:#967044;border-bottom:1px solid var(--gold);padding-bottom:7px}
-        .products-section{background:#eee8de}
-        .section-heading{text-align:center;padding:75px 20px 45px}
-        .section-heading h2{font-size:30px;margin:15px 0}
-        .section-heading p{color:#77716a;font-size:14px}
-        .products-grid{max-width:1250px;margin:auto;padding:0 35px 90px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-        .product-card{background:#fffdf9;text-align:center;padding-bottom:28px;transition:.3s}
-        .product-card:hover{transform:translateY(-8px);box-shadow:0 15px 30px #00000012}
-        .product-card img{width:100%;height:340px;object-fit:cover}
-        .product-card h3{font-size:18px;margin:22px 0 8px}
-        .product-card p{font-size:13px;color:#77716a;margin-bottom:20px}
-        .product-card a{color:#967044;border-bottom:1px solid var(--gold);font-size:13px;padding-bottom:5px}
-        .features{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;text-align:center}
-        .feature{padding:25px}
-        .feature-icon{font-size:36px;color:var(--gold);margin-bottom:15px}
-        .feature h3{margin-bottom:12px}
-        .feature p{font-size:13px;line-height:2.3;color:#77716a}
-        .dark-banner{background:#171613;color:white;text-align:center;padding:75px 20px}
-        .dark-banner small{color:#d5b27f;letter-spacing:3px}
-        .dark-banner h2{font-size:30px;margin:20px}
-        .dark-banner p{color:#c6beb2;margin-bottom:30px;line-height:2}
-        footer{background:#11100e;color:#d8d0c4;padding:60px 35px 25px}
-        .footer-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:50px}
-        .footer-brand{font-family:Georgia,serif;font-size:35px;letter-spacing:5px;margin-bottom:18px}
-        .footer-brand span{color:var(--gold)}
-        footer h3{color:#d8b782;margin-bottom:20px}
-        footer p,footer a{font-size:13px;color:#aaa197;line-height:2.5}
-        .footer-links{display:flex;flex-direction:column;gap:8px}
-        .footer-links a:hover{color:var(--gold)}
-        .copyright{max-width:1180px;margin:40px auto 0;padding-top:20px;border-top:1px solid #34302a;text-align:center;color:#81796e;font-size:12px}
+    <link rel="stylesheet" href="css/style.css">
 
-        @media(max-width:850px){
-            .header-inner{padding:18px 22px}
-            .menu-toggle{display:block}
-            nav{display:none;position:absolute;top:100%;right:0;left:0;background:var(--cream);padding:25px;flex-direction:column;text-align:center}
-            nav.show{display:flex}
-            .header-button{display:none}
-            .intro{grid-template-columns:1fr}
-            .products-grid{grid-template-columns:repeat(2,1fr)}
-            .footer-inner{grid-template-columns:1fr 1fr}
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
-        @media(max-width:560px){
-            .hero-content{padding:55px 25px}
-            .hero h1{font-size:37px}
-            .section{padding:60px 22px}
-            .products-grid{grid-template-columns:1fr;padding:0 22px 60px}
-            .features{grid-template-columns:1fr}
-            .footer-inner{grid-template-columns:1fr}
-            .intro img{height:320px}
+
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background: #f8f5ef;
+            color: #25221e;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        :root {
+            --gold: #bd9860;
+            --dark: #171613;
+            --cream: #f8f5ef;
+        }
+
+        /* نوار بالایی */
+        .top-bar {
+            height: 40px;
+            background: #30251f;
+            color: #e8d5b9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 12px;
+            font-weight: 400;
+        }
+
+        /* هدر اصلی هماهنگ با سایر صفحات */
+        header {
+            background: #fffefa;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            height: 94px;
+            border-bottom: 1px solid #eee9e1;
+        }
+
+        .header-inner {
+            max-width: 1250px;
+            height: 100%;
+            margin: auto;
+            padding: 0 35px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            font-family: Arial, sans-serif;
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            color: #a77b48;
+        }
+
+        .brand span {
+            color: #a77b48;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 34px;
+        }
+
+        nav a {
+            font-size: 14px;
+            font-weight: 500;
+            color: #30251f;
+            transition: .3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #a77b48;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: 0;
+            font-size: 26px;
+            color: #30251f;
+            cursor: pointer;
+        }
+
+        /* بخش اصلی */
+        .hero {
+            min-height: 610px;
+            background:
+                linear-gradient(90deg, rgba(12,11,9,.8), rgba(12,11,9,.15)),
+                url('images/banner.jpg') center/cover;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 1250px;
+            width: 100%;
+            margin: auto;
+            padding: 70px 45px;
+        }
+
+        .hero small {
+            color: #dfbd8c;
+            letter-spacing: 4px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 5vw, 65px);
+            line-height: 1.7;
+            margin: 20px 0;
+        }
+
+        .hero h1 span {
+            color: #dfbd8c;
+        }
+
+        .hero p {
+            color: #e4ded5;
+            font-size: 15px;
+            line-height: 2.5;
+            max-width: 530px;
+            margin-bottom: 30px;
+        }
+
+        .gold-button {
+            display: inline-block;
+            background: var(--gold);
+            color: white;
+            padding: 14px 32px;
+            transition: .3s;
+        }
+
+        .gold-button:hover {
+            background: transparent;
+            border: 1px solid var(--gold);
+        }
+
+        /* معرفی ELORA */
+        .section {
+            max-width: 1250px;
+            margin: auto;
+            padding: 90px 35px;
+        }
+
+        .intro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .intro img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+        }
+
+        .intro small,
+        .section-heading small {
+            color: var(--gold);
+            letter-spacing: 3px;
+        }
+
+        .intro h2 {
+            font-size: 30px;
+            line-height: 1.8;
+            margin: 18px 0;
+        }
+
+        .intro p {
+            color: #77716a;
+            line-height: 2.6;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .text-link {
+            color: #967044;
+            border-bottom: 1px solid var(--gold);
+            padding-bottom: 7px;
+        }
+
+        /* محصولات */
+        .products-section {
+            background: #eee8de;
+        }
+
+        .section-heading {
+            text-align: center;
+            padding: 75px 20px 45px;
+        }
+
+        .section-heading h2 {
+            font-size: 30px;
+            margin: 15px 0;
+        }
+
+        .section-heading p {
+            color: #77716a;
+            font-size: 14px;
+        }
+
+        .products-grid {
+            max-width: 1250px;
+            margin: auto;
+            padding: 0 35px 90px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .product-card {
+            background: #fffdf9;
+            text-align: center;
+            padding-bottom: 28px;
+            transition: .3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px #00000012;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 340px;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            font-size: 18px;
+            margin: 22px 0 8px;
+        }
+
+        .product-card p {
+            font-size: 13px;
+            color: #77716a;
+            margin-bottom: 20px;
+        }
+
+        .product-card a {
+            color: #967044;
+            border-bottom: 1px solid var(--gold);
+            font-size: 13px;
+            padding-bottom: 5px;
+        }
+
+        /* ویژگی‌ها */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+
+        .feature {
+            padding: 25px;
+        }
+
+        .feature-icon {
+            font-size: 36px;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .feature h3 {
+            margin-bottom: 12px;
+        }
+
+        .feature p {
+            font-size: 13px;
+            line-height: 2.3;
+            color: #77716a;
+        }
+
+        /* بنر پایانی */
+        .dark-banner {
+            background: #171613;
+            color: white;
+            text-align: center;
+            padding: 75px 20px;
+        }
+
+        .dark-banner small {
+            color: #d5b27f;
+            letter-spacing: 3px;
+        }
+
+        .dark-banner h2 {
+            font-size: 30px;
+            margin: 20px;
+        }
+
+        .dark-banner p {
+            color: #c6beb2;
+            margin-bottom: 30px;
+            line-height: 2;
+        }
+
+        /* فوتر */
+        footer {
+            background: #11100e;
+            color: #d8d0c4;
+            padding: 60px 35px 25px;
+        }
+
+        .footer-inner {
+            max-width: 1180px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 50px;
+        }
+
+        .footer-brand {
+            font-family: Georgia, serif;
+            font-size: 35px;
+            letter-spacing: 5px;
+            margin-bottom: 18px;
+        }
+
+        .footer-brand span {
+            color: var(--gold);
+        }
+
+        footer h3 {
+            color: #d8b782;
+            margin-bottom: 20px;
+        }
+
+        footer p,
+        footer a {
+            font-size: 13px;
+            color: #aaa197;
+            line-height: 2.5;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+
+        .copyright {
+            max-width: 1180px;
+            margin: 40px auto 0;
+            padding-top: 20px;
+            border-top: 1px solid #34302a;
+            text-align: center;
+            color: #81796e;
+            font-size: 12px;
+        }
+
+        /* نسخه موبایل */
+        @media(max-width: 850px) {
+            .header {
+                height: 75px;
+            }
+
+            .header-inner {
+                padding: 0 22px;
+            }
+
+            .brand {
+                font-size: 25px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 75px;
+                right: 0;
+                left: 0;
+                background: #fffefa;
+                padding: 15px 0;
+                flex-direction: column;
+                text-align: center;
+                gap: 0;
+                box-shadow: 0 10px 20px rgba(0,0,0,.08);
+            }
+
+            nav.show {
+                display: flex;
+            }
+
+            nav a {
+                width: 100%;
+                padding: 15px;
+                border-top: 1px solid #eee9e1;
+            }
+
+            .intro {
+                grid-template-columns: 1fr;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-inner {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media(max-width: 560px) {
+            .hero-content {
+                padding: 55px 25px;
+            }
+
+            .hero h1 {
+                font-size: 37px;
+            }
+
+            .section {
+                padding: 60px 22px;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+                padding: 0 22px 60px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-inner {
+                grid-template-columns: 1fr;
+            }
+
+            .intro img {
+                height: 320px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-<div class="top-bar">ELORA — تجربه‌ای متفاوت از دنیای رایحه‌ها</div>
+<div class="top-bar">
+    دنیای رایحه‌های خاص، تجربه‌ای متفاوت با ELORA
+</div>
 
 <header>
     <div class="header-inner">
+
         <a href="index.html" class="brand">EL<span>O</span>RA</a>
 
-        <button class="menu-toggle" id="menuToggle">☰</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false">☰</button>
 
         <nav id="navigation">
-            <a href="index.html">صفحه اصلی</a>
+            <a href="index.html" class="active">صفحه اصلی</a>
             <a href="about.html">درباره ما</a>
             <a href="products.html">محصولات</a>
             <a href="contact.html">تماس با ما</a>
         </nav>
 
-        <a href="products.html" class="header-button">مشاهده عطرها</a>
     </div>
 </header>
 
@@ -116,32 +498,45 @@
     <section class="hero">
         <div class="hero-content">
             <small>THE ART OF FRAGRANCE</small>
-            <h1>هر رایحه،<br>داستانی از <span>شخصیت تو</span></h1>
+
+            <h1>
+                هر رایحه،<br>
+                داستانی از <span>شخصیت تو</span>
+            </h1>
+
             <p>
                 به دنیای ELORA خوش آمدید؛ جایی که عطرها فقط یک رایحه نیستند،
                 بلکه بخشی از خاطرات، احساسات و سبک زندگی شما هستند.
             </p>
+
             <a href="products.html" class="gold-button">کشف مجموعه عطرها</a>
         </div>
     </section>
 
     <section class="section">
         <div class="intro">
+
             <img src="images/perfume1.jpg" alt="عطر ELORA">
+
             <div>
                 <small>ABOUT ELORA</small>
+
                 <h2>زیبایی در جزئیات است؛ ماندگاری در خاطره‌ها</h2>
+
                 <p>
                     در ELORA باور داریم هر فرد رایحه‌ای منحصربه‌فرد دارد.
                     تلاش می‌کنیم مجموعه‌ای از عطرهای خاص و جذاب را معرفی کنیم
                     تا انتخاب رایحه، تجربه‌ای لذت‌بخش و متناسب با سلیقه شما باشد.
                 </p>
+
                 <a href="about.html" class="text-link">بیشتر درباره ELORA ←</a>
             </div>
+
         </div>
     </section>
 
     <section class="products-section">
+
         <div class="section-heading">
             <small>OUR COLLECTION</small>
             <h2>دنیای رایحه‌های ELORA</h2>
@@ -149,6 +544,7 @@
         </div>
 
         <div class="products-grid">
+
             <article class="product-card">
                 <img src="images/perfume1.jpg" alt="عطر شماره یک">
                 <h3>رایحه‌ای از ظرافت</h3>
@@ -169,10 +565,12 @@
                 <p>برای کسانی که متفاوت انتخاب می‌کنند</p>
                 <a href="products.html">مشاهده جزئیات</a>
             </article>
+
         </div>
     </section>
 
     <section class="section">
+
         <div class="section-heading">
             <small>WHY ELORA</small>
             <h2>چرا ELORA؟</h2>
@@ -180,6 +578,7 @@
         </div>
 
         <div class="features">
+
             <div class="feature">
                 <div class="feature-icon">✧</div>
                 <h3>تنوع رایحه‌ها</h3>
@@ -197,6 +596,7 @@
                 <h3>تجربه متفاوت</h3>
                 <p>ساختن تجربه‌ای دلنشین از انتخاب و شناخت عطر.</p>
             </div>
+
         </div>
     </section>
 
@@ -210,10 +610,15 @@
 </main>
 
 <footer>
+
     <div class="footer-inner">
+
         <div>
             <div class="footer-brand">EL<span>O</span>RA</div>
-            <p>ELORA دنیایی از رایحه‌های خاص است؛ جایی برای کشف عطرهایی که هرکدام داستانی متفاوت دارند.</p>
+            <p>
+                ELORA دنیایی از رایحه‌های خاص است؛ جایی برای کشف عطرهایی
+                که هرکدام داستانی متفاوت دارند.
+            </p>
         </div>
 
         <div>
@@ -228,22 +633,32 @@
 
         <div>
             <h3>ارتباط با ما</h3>
-            <p>برای دریافت اطلاعات بیشتر درباره محصولات و خدمات می‌توانید از صفحه تماس با ما استفاده کنید.</p>
+            <p>
+                برای دریافت اطلاعات بیشتر درباره محصولات و خدمات
+                می‌توانید از صفحه تماس با ما استفاده کنید.
+            </p>
             <a href="contact.html">ارتباط با ELORA ←</a>
         </div>
+
     </div>
 
-    <div class="copyright">© 2026 ELORA. تمامی حقوق محفوظ است.</div>
+    <div class="copyright">
+        © 2026 ELORA. تمامی حقوق محفوظ است.
+    </div>
+
 </footer>
 
 <script src="js/script.js"></script>
+
 <script>
     const menuToggle = document.getElementById('menuToggle');
     const navigation = document.getElementById('navigation');
 
     menuToggle.addEventListener('click', function() {
         navigation.classList.toggle('show');
+
         const opened = navigation.classList.contains('show');
+
         menuToggle.textContent = opened ? '✕' : '☰';
         menuToggle.setAttribute('aria-expanded', opened);
     });
@@ -259,3 +674,4 @@
 
 </body>
 </html>
+```
