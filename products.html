@@ -1,137 +1,163 @@
+```html
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>محصولات | ELORA</title>
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محصولات | ELORA</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 
-    <style>
-        .shop-hero {
-            min-height: 430px;
-            background:
-                linear-gradient(rgba(20,15,18,.45),rgba(20,15,18,.65)),
-                url('images/banner.jpg') center/cover;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: white;
-            padding: 30px;
-        }
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf7f1;color:#30271f;font-family:'Vazirmatn',sans-serif;line-height:1.9}
+a{text-decoration:none;color:inherit}
+.topbar{background:#30271f;color:#e8d6b5;text-align:center;padding:8px;font-size:12px}
+header{background:#fffdf9;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee5d8;position:sticky;top:0;z-index:10}
+.logo{font-size:30px;font-weight:800;letter-spacing:4px;color:#9b7445}
+nav{display:flex;gap:30px}
+nav a{font-size:14px}
+nav a:hover,nav a.active{color:#b68a50}
+.menu-btn{display:none;background:none;border:0;font-size:25px;cursor:pointer}
+.shop-hero{min-height:400px;background:linear-gradient(rgba(20,15,18,.4),rgba(20,15,18,.7)),url('images/banner.jpg') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:white;padding:30px}
+.shop-hero h1{font-size:clamp(38px,5vw,65px);margin-bottom:15px}
+.shop-hero p{font-size:17px}
+.shop-intro{text-align:center;padding:65px 20px 25px}
+.shop-intro h2{font-size:32px}
+.shop-intro p{color:#777;line-height:2}
+.shop-container{padding:35px 7% 85px}
+.shop-filters{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:40px}
+.filter-btn{padding:10px 25px;border:1px solid #c5a477;background:transparent;color:#4a4038;border-radius:30px;cursor:pointer;font-family:inherit}
+.filter-btn:hover,.filter-btn.active{background:#a77b48;color:white}
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px}
+.shop-card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 7px 25px #00000012;transition:.3s}
+.shop-card:hover{transform:translateY(-7px)}
+.shop-card img{width:100%;height:310px;object-fit:cover;display:block}
+.shop-details{padding:22px;text-align:center}
+.shop-category{color:#a77b48;font-size:12px}
+.shop-details h3{font-size:21px;margin:12px 0}
+.shop-details p{color:#777;font-size:14px;min-height:55px}
+.shop-price{font-size:16px;font-weight:bold;color:#a77b48;margin:17px 0}
+.shop-link{display:inline-block;background:#30271f;color:white;padding:10px 25px;font-size:13px}
+.shop-link:hover{background:#a77b48}
+footer{background:#211b16;color:#e9dfd2;padding:45px 9% 20px;text-align:center}
+footer .logo{margin-bottom:12px}
+footer p{color:#bdb0a1;font-size:13px}
+.footer-links{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;margin:22px 0;font-size:13px}
+.copyright{border-top:1px solid #40362d;padding-top:18px;margin-top:20px;font-size:11px}
+@media(max-width:768px){
+header{padding:15px 6%}
+.menu-btn{display:block}
+nav{display:none;position:absolute;top:100%;right:0;width:100%;background:#fffdf9;flex-direction:column;gap:0;padding:10px 25px}
+nav.show{display:flex}
+nav a{padding:12px 0;border-bottom:1px solid #eee5d8}
+.shop-container{padding:30px 5%}
+.shop-card img{height:280px}
+}
+</style>
+</head>
 
-        .shop-hero h1 {
-            font-size: clamp(38px,5vw,65px);
-            letter-spacing: 2px;
-            margin-bottom: 15px;
-        }
+<body>
 
-        .shop-hero p {
-            font-size: 17px;
-            line-height: 2;
-        }
+<div class="topbar">دنیای رایحه‌های خاص؛ تجربه‌ای متفاوت با ELORA</div>
 
-        .shop-intro {
-            text-align: center;
-            padding: 65px 20px 25px;
-        }
+<header>
+<a href="index.html" class="logo">ELORA</a>
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+<nav id="navigation">
+<a href="index.html">صفحه اصلی</a>
+<a href="about.html">درباره ما</a>
+<a href="products.html" class="active">محصولات</a>
+<a href="contact.html">تماس با ما</a>
+</nav>
+</header>
 
-        .shop-intro h2 {
-            font-size: 32px;
-            margin-bottom: 15px;
-        }
+<section class="shop-hero">
+<div>
+<h1>مجموعه عطرهای ELORA</h1>
+<p>رایحه‌ای متناسب با سلیقه و شخصیت منحصربه‌فرد شما</p>
+</div>
+</section>
 
-        .shop-intro p {
-            color: #777;
-            line-height: 2;
-        }
+<section class="shop-intro">
+<h2>دنیای رایحه‌ها</h2>
+<p>مجموعه‌ای از عطرهای خاص برای سلیقه‌های متفاوت</p>
+</section>
 
-        .shop-container {
-            padding: 35px 7% 85px;
-        }
+<main class="shop-container">
 
-        .shop-filters {
-            display: flex;
-            justify-content: center;
-            gap: 12px;
-            flex-wrap: wrap;
-            margin-bottom: 40px;
-        }
+<div class="shop-filters">
+<button class="filter-btn active" onclick="filterProducts('all',this)">همه محصولات</button>
+<button class="filter-btn" onclick="filterProducts('women',this)">زنانه</button>
+<button class="filter-btn" onclick="filterProducts('men',this)">مردانه</button>
+<button class="filter-btn" onclick="filterProducts('unisex',this)">مشترک</button>
+</div>
 
-        .filter-btn {
-            padding: 10px 25px;
-            border: 1px solid #c5a477;
-            background: transparent;
-            color: #4a4038;
-            border-radius: 30px;
-            cursor: pointer;
-            font-family: inherit;
-            transition: .3s;
-        }
+<div class="shop-grid">
 
-        .filter-btn:hover,
-        .filter-btn.active {
-            background: #a77b48;
-            color: white;
-        }
+<div class="shop-card" data-category="women">
+<img src="images/perfume1.jpg" alt="عطر زنانه">
+<div class="shop-details">
+<span class="shop-category">WOMEN COLLECTION</span>
+<h3>رایحه لطافت</h3>
+<p>رایحه‌ای دلنشین و ظریف برای لحظات خاص.</p>
+<div class="shop-price">برای اطلاع از قیمت تماس بگیرید</div>
+<a href="contact.html" class="shop-link">اطلاعات بیشتر</a>
+</div>
+</div>
 
-        .shop-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
-            gap: 30px;
-        }
+<div class="shop-card" data-category="men">
+<img src="images/perfume2.jpg" alt="عطر مردانه">
+<div class="shop-details">
+<span class="shop-category">MEN COLLECTION</span>
+<h3>رایحه قدرت</h3>
+<p>انتخابی جذاب برای علاقه‌مندان به رایحه‌های خاص.</p>
+<div class="shop-price">برای اطلاع از قیمت تماس بگیرید</div>
+<a href="contact.html" class="shop-link">اطلاعات بیشتر</a>
+</div>
+</div>
 
-        .shop-card {
-            background: #fff;
-            border-radius: 14px;
-            overflow: hidden;
-            box-shadow: 0 7px 25px rgba(0,0,0,.07);
-            transition: .35s;
-        }
+<div class="shop-card" data-category="unisex">
+<img src="images/perfume3.jpg" alt="عطر مشترک">
+<div class="shop-details">
+<span class="shop-category">UNISEX COLLECTION</span>
+<h3>رایحه ماندگار</h3>
+<p>ترکیبی متفاوت برای سلیقه‌های خاص و منحصربه‌فرد.</p>
+<div class="shop-price">برای اطلاع از قیمت تماس بگیرید</div>
+<a href="contact.html" class="shop-link">اطلاعات بیشتر</a>
+</div>
+</div>
 
-        .shop-card:hover {
-            transform: translateY(-9px);
-            box-shadow: 0 15px 35px rgba(0,0,0,.13);
-        }
+</div>
+</main>
 
-        .shop-card img {
-            width: 100%;
-            height: 310px;
-            object-fit: cover;
-            display: block;
-        }
+<footer>
+<div class="logo">ELORA</div>
+<p>تجربه‌ای متفاوت از دنیای عطر و رایحه‌ها</p>
+<div class="footer-links">
+<a href="index.html">صفحه اصلی</a>
+<a href="about.html">درباره ما</a>
+<a href="products.html">محصولات</a>
+<a href="contact.html">تماس با ما</a>
+</div>
+<div class="copyright">تمامی حقوق این وب‌سایت متعلق به ELORA است.</div>
+</footer>
 
-        .shop-details {
-            padding: 22px;
-            text-align: center;
-        }
+<script>
+function toggleMenu(){
+document.getElementById('navigation').classList.toggle('show');
+}
 
-        .shop-category {
-            color: #a77b48;
-            font-size: 12px;
-            letter-spacing: 1px;
-        }
+function filterProducts(category,button){
+document.querySelectorAll('.filter-btn').forEach(btn=>btn.classList.remove('active'));
+button.classList.add('active');
 
-        .shop-details h3 {
-            font-size: 21px;
-            margin: 12px 0;
-        }
+document.querySelectorAll('.shop-card').forEach(card=>{
+card.style.display=(category==='all'||card.dataset.category===category)?'block':'none';
+});
+}
+</script>
 
-        .shop-details p {
-            color: #777;
-            line-height: 1.9;
-            font-size: 14px;
-            min-height: 55px;
-        }
-
-        .shop-price {
-            font-size: 16px;
-            font-weight: bold;
-            color: #a77b48;
-            margin: 17px 0;
-        }
-
-        .shop-link {
-            display: block;
-            padding: 12px;
-        }
+</body>
+</html>
+```

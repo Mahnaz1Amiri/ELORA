@@ -6,6 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>تماس با ما | ELORA</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
 
     <style>
@@ -15,11 +19,81 @@
 
         body {
             margin: 0;
-            font-family: Tahoma, sans-serif;
+            font-family: 'Vazirmatn', sans-serif;
             background: #faf7f2;
             color: #30251f;
         }
 
+        /* نوار بالایی */
+        .topbar {
+            height: 40px;
+            background: #30251f;
+            color: #e8d5b9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 400;
+        }
+
+        /* هدر اصلی */
+        .header {
+            width: 100%;
+            height: 94px;
+            background: #fffefa;
+            position: relative;
+            z-index: 100;
+            border-bottom: 1px solid #eee9e1;
+        }
+
+        .header .container {
+            max-width: 1250px;
+            height: 100%;
+            margin: auto;
+            padding: 0 35px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            color: #a77b48;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: 3px;
+        }
+
+        .navigation {
+            display: flex;
+            align-items: center;
+            gap: 34px;
+        }
+
+        .navigation a {
+            color: #30251f;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: .3s;
+        }
+
+        .navigation a:hover,
+        .navigation a.active {
+            color: #a77b48;
+        }
+
+        .menu-toggle {
+            display: none;
+            border: none;
+            background: transparent;
+            font-size: 25px;
+            cursor: pointer;
+            color: #30251f;
+        }
+
+        /* بخش اصلی تماس */
         .contact-hero {
             min-height: 340px;
             background:
@@ -36,12 +110,12 @@
         .contact-hero h1 {
             font-size: 42px;
             margin-bottom: 15px;
-            letter-spacing: 2px;
+            font-weight: 800;
         }
 
         .contact-hero p {
             font-size: 16px;
-            line-height: 2;
+            line-height: 2.2;
             color: #eee2d2;
         }
 
@@ -65,11 +139,12 @@
         .contact-heading h2 {
             font-size: 30px;
             margin: 12px 0;
+            font-weight: 700;
         }
 
         .contact-heading p {
             color: #81766d;
-            line-height: 2;
+            line-height: 2.2;
         }
 
         .contact-grid {
@@ -127,6 +202,7 @@
             color: #e0d6cd;
             font-size: 13px;
             line-height: 2;
+            overflow-wrap: anywhere;
         }
 
         .contact-form {
@@ -205,6 +281,7 @@
             color: #897d72;
             font-size: 12px;
             margin-top: 15px;
+            line-height: 2;
         }
 
         .contact-bottom {
@@ -219,16 +296,77 @@
 
         .contact-bottom p {
             color: #75685d;
-            line-height: 2;
+            line-height: 2.2;
         }
 
+        .footer {
+            background: #30251f;
+            color: #e8d5b9;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px;
+        }
+
+        /* نمایش در موبایل */
         @media (max-width: 768px) {
+            .header {
+                height: 75px;
+            }
+
+            .header .container {
+                padding: 0 20px;
+            }
+
+            .logo {
+                font-size: 25px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .navigation {
+                display: none;
+                position: absolute;
+                top: 75px;
+                right: 0;
+                width: 100%;
+                background: #fffefa;
+                flex-direction: column;
+                align-items: center;
+                gap: 0;
+                box-shadow: 0 10px 20px rgba(0,0,0,.08);
+            }
+
+            .navigation.show {
+                display: flex;
+            }
+
+            .navigation a {
+                width: 100%;
+                text-align: center;
+                padding: 15px;
+                border-top: 1px solid #eee9e1;
+            }
+
             .contact-grid {
                 grid-template-columns: 1fr;
             }
 
+            .contact-hero {
+                min-height: 280px;
+            }
+
             .contact-hero h1 {
-                font-size: 30px;
+                font-size: 29px;
+            }
+
+            .contact-hero p {
+                font-size: 14px;
+            }
+
+            .contact-heading h2 {
+                font-size: 25px;
             }
 
             .form-row {
@@ -246,18 +384,24 @@
 
 <body>
 
+    <div class="topbar">
+        دنیای رایحه‌های خاص، تجربه‌ای متفاوت با ELORA
+    </div>
+
     <header class="header">
         <div class="container">
+
             <a href="index.html" class="logo">ELORA</a>
 
             <button class="menu-toggle" aria-label="باز کردن منو">☰</button>
 
             <nav class="navigation">
-                <a href="index.html">خانه</a>
+                <a href="index.html">صفحه اصلی</a>
                 <a href="about.html">درباره ما</a>
                 <a href="products.html">محصولات</a>
-                <a href="contact.html">تماس با ما</a>
+                <a href="contact.html" class="active">تماس با ما</a>
             </nav>
+
         </div>
     </header>
 
@@ -297,7 +441,7 @@
                     <div class="info-icon">☎</div>
                     <div>
                         <h4>شماره تماس</h4>
-                        <p>۰۹۱۲۱۲۳۴۵۶۷</p>
+                        <p>09026369018</p>
                     </div>
                 </div>
 
@@ -305,7 +449,7 @@
                     <div class="info-icon">✉</div>
                     <div>
                         <h4>ایمیل</h4>
-                        <p>info@example.com</p>
+                        <p>sama.bakhsheshi.82@gmail.com</p>
                     </div>
                 </div>
 
@@ -382,6 +526,15 @@
     <script src="js/script.js"></script>
 
     <script>
+        // منوی موبایل
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navigation = document.querySelector(".navigation");
+
+        menuToggle.addEventListener("click", function () {
+            navigation.classList.toggle("show");
+        });
+
+        // پیام نمایشی فرم
         document.getElementById("contactForm").addEventListener("submit", function(event) {
             event.preventDefault();
 
